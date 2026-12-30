@@ -1,7 +1,8 @@
 #profile-title: Black list Niyakwi
 #profile-update-interval: 2
 #support-url: https://t.me/Niyakwi_news
-vless://0689d7e3-4d55-48d5-a196-08058b9dd084@66.90.86.19:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=015w.tulip-vps.biz&fp=edge&pbk=QtNLsoGcOxthnOtB6FwHEU5HNSr4ytOc0rUTmxNuhSM&sid=2851f3f2e2be3c9c#%F0%9F%87%B3%F0%9F%87%B1+1635ms
-vless://15c0d2a5-7cf7-459d-9bc5-5f661141bd00@185.181.165.172:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=IzaPcjmstQaKL_JxeVY-y_buKnIb8bBmddOsYSokT0A&sid=69b3801f8bc7f02b#%F0%9F%87%B3%F0%9F%87%B1+944ms
-vless://317e2159-9b1e-40db-82b8-9e4b88c5b6e9@img-29d73751.edgestore.info:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=R2oK5M6JR2c20rV4bWF7Xg7u0qMWkErDVWvLhtiG0k8&security=reality&sid=3381c0f722f16a6f&sni=img-29d73751.edgestore.info&type=tcp#%F0%9F%87%AD%F0%9F%87%B0+1415ms
-vless://8f254442-d43d-4a79-b578-cf7aab67bfdc@42.200.172.25:443?security=reality&sni=pypi.org&fp=firefox&pbk=mb1UAAw_wH7JPdT8I5MJbxPrYRHW2zC1Fmxtez1-1EU&sid=a1369be7#%F0%9F%87%AD%F0%9F%87%B0+5105ms
+vless://01717139-0d84-43c7-943e-11e57c477eb0@welcome.klikvps.ru:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=welcome.klikvps.ru&fp=qq&pbk=m6X2_QbKUWAY1tIMWDJoqauPMTFG7FudYL4hG2sp7XU&sid=b878ae6472188818&spx=%2F#%F0%9F%87%B3%F0%9F%87%B1+437ms
+vless://0689d7e3-4d55-48d5-a196-08058b9dd084@66.90.86.19:443?flow=xtls-rprx-vision&security=reality&sni=015w.tulip-vps.biz&fp=edge&pbk=QtNLsoGcOxthnOtB6FwHEU5HNSr4ytOc0rUTmxNuhSM&sid=2851f3f2e2be3c9c#%F0%9F%87%B3%F0%9F%87%B1+1628ms
+vless://0689d7e3-4d55-48d5-a196-08058b9dd084@66.90.86.19:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=015w.tulip-vps.biz&fp=edge&pbk=QtNLsoGcOxthnOtB6FwHEU5HNSr4ytOc0rUTmxNuhSM&sid=2851f3f2e2be3c9c#%F0%9F%87%AB%F0%9F%87%B7+2661ms+%C2%B7+YT%E2%9C%93+TG%E2%9C%93+GPT%E2%9C%93+GEM%E2%9C%95
+vless://15c0d2a5-7cf7-459d-9bc5-5f661141bd00@185.181.165.172:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.ubuntu.com&pbk=IzaPcjmstQaKL_JxeVY-y_buKnIb8bBmddOsYSokT0A&sid=69b3801f8bc7f02b&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1+690ms
+vless://8f254442-d43d-4a79-b578-cf7aab67bfdc@42.200.172.25:443?type=tcp&security=reality&encryption=none&sni=pypi.org&fp=firefox&pbk=mb1UAAw_wH7JPdT8I5MJbxPrYRHW2zC1Fmxtez1-1EU&sid=a1369be7#%F0%9F%87%AD%F0%9F%87%B0+2974ms
